@@ -1,0 +1,1 @@
+This is the BI Assignment for our BI Course in University, taught be Damianos Hajiadoniou
