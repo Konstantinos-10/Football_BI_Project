@@ -3,7 +3,7 @@ from pathlib import Path
 
 def fetch_wc_2022_matches():
     fb = sd.FBref(
-        leagues="INT-World Cup",
+        leagues="Big 5 European Leagues Combined",
         seasons=2022
     )
     matches = fb.read_schedule()
@@ -16,6 +16,6 @@ if __name__ == "__main__":
 
     out = Path(__file__).resolve().parents[1] / "data" / "raw"
     out.mkdir(parents=True, exist_ok=True)
-    df.to_csv(out / "wc_2022_schedule.csv", index=False)
-    print("Saved:", out / "wc_2022_schedule.csv")
+    df.to_csv(out / "big5_combined.csv", index=False)
+    print("Saved:", out / "big5_combined.csv")
 
